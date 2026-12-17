@@ -3,7 +3,7 @@
 #
 # 이 사이트는 소개·안내용 페이지이며, 예약과 개인 예약 정보는 공식 사이트(debonparis.com)에 있습니다.
 # 검색엔진과 주요 AI 크롤러를 모두 허용합니다.
-# 배포 전 https://horowitz331.github.io/debonparis 을 실제 도메인으로 치환하세요.
+# 배포 주소: https://horowitz331.github.io/debonparis
 
 User-agent: *
 Allow: /
