@@ -1,0 +1,54 @@
+# robots.txt — 드봉민박 (De Bon PARIS) 소개 페이지
+# 작성일: 2026-12-17
+#
+# 이 사이트는 소개·안내용 페이지이며, 예약과 개인 예약 정보는 공식 사이트(debonparis.com)에 있습니다.
+# 검색엔진과 주요 AI 크롤러를 모두 허용합니다.
+# 배포 전 https://horowitz331.github.io/debonparis 을 실제 도메인으로 치환하세요.
+
+User-agent: *
+Allow: /
+
+# ---------- 검색엔진 ----------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+# ---------- AI 크롤러 ----------
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://horowitz331.github.io/debonparis/sitemap.xml
+
+# 이 사이트는 /llms.txt 에 AI용 구조화 안내를 함께 제공합니다.
