@@ -989,3 +989,7 @@ a:hover { color: var(--wine-deep); }
 @media (max-width: 380px) {
   .brand .brand-en { display: none; }
 }
+
+/* 문서 첫 제목이 본문 맨 위에 올 때 위쪽 구분선·여백 제거 */
+.prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.prose > h3:first-child { margin-top: 0; }
