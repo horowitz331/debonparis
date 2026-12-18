@@ -993,3 +993,17 @@ a:hover { color: var(--wine-deep); }
 /* 문서 첫 제목이 본문 맨 위에 올 때 위쪽 구분선·여백 제거 */
 .prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 .prose > h3:first-child { margin-top: 0; }
+
+/* ---------- 보정: 문서형 페이지(prose) 안의 CTA 배너 ---------- */
+/* .prose p / .prose h2 규칙이 배너의 밝은 글자색과 여백을 덮어쓰지 않도록 고정 */
+.prose .banner h2 {
+  margin: 0 0 6px;
+  padding-top: 0;
+  border-top: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 2.6vw, 1.55rem);
+  color: #fdf6ec;
+  line-height: 1.4;
+}
+.prose .banner p { color: rgba(253, 246, 236, .78); }
+.prose .banner .btn-light { color: var(--wine-deep); }
