@@ -1,9 +1,11 @@
 # robots.txt — 드봉민박 (De Bon PARIS) 소개 페이지
-# 작성일: 2026-12-17
+# 작성일: 2026-12-17 / 최종 수정: 2026-12-19 (콘텐츠 5개 추가, 9개 URL)
 #
 # 이 사이트는 소개·안내용 페이지이며, 예약과 개인 예약 정보는 공식 사이트(debonparis.com)에 있습니다.
 # 검색엔진과 주요 AI 크롤러를 모두 허용합니다.
 # 배포 주소: https://horowitz331.github.io/debonparis
+# 주의: GitHub Pages 프로젝트 사이트라 robots.txt가 루트가 아니라 /debonparis/robots.txt 로 서빙됩니다.
+#       최종 구조는 공식 도메인(debonparis.com) 중심으로 통합하는 것을 권장합니다.
 
 User-agent: *
 Allow: /

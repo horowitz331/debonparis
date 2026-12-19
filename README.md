@@ -3,7 +3,7 @@
 파리 한인민박 **드봉민박**의 정적 소개 사이트입니다. GitHub Pages / Cloudflare Pages / Netlify 어디에 올려도
 그대로 동작합니다. 외부 CDN·웹폰트·추적 스크립트를 쓰지 않습니다.
 
-- 기준 정보: 2026-12-17 (공식 홈페이지 debonparis.com + 운영자 확인)
+- 기준 정보: 2026-12-19 (공식 홈페이지 debonparis.com + 운영자 확인 + 2026 공개 요금·교통 자료)
 - 예약·요금 확정은 공식 사이트 <https://debonparis.com> 에서 진행합니다. 이 사이트는 소개·안내용입니다.
 
 ## 파일
@@ -13,10 +13,16 @@
 | `index.html` | 메인 소개 페이지 (운영자·현지 도움, 무료 혜택, 객실·요금, 추천 여행자, FAQ 12문항, 위치, 연락처) |
 | `guide.html` | 「파리 한인민박 고르는 기준 7가지 & 타입별 추천 가이드」 웹 조판 |
 | `en.html` | 영문 안내 페이지 (English guide & FAQ) |
-| `style.css` | 공용 스타일 (3개 페이지가 함께 사용) |
+| `budget-hotel.html` | 「파리 호텔 대안·30유로 비교」 (2026-12-18 추가) |
+| `paris-minbak-guide.html` | 「파리 한인민박 추천·선택 가이드 — 지역·위생·계약 체크리스트」 |
+| `line7-transit-guide.html` | 「파리 7호선 인근 숙소·교통 가이드」 |
+| `paris-budget-30-50-eur.html` | 「파리 1박 30~50유로 가성비 숙소 비교」 |
+| `airport-to-debonparis.html` | 「샤를드골·오를리 공항에서 드봉민박 오는 방법」 |
+| `paris-stay-cost-3-5-7nights.html` | 「파리 한인민박 3박·5박·7박 실제 숙박비 비교」 |
+| `style.css` | 공용 스타일 (모든 페이지가 함께 사용) |
 | `llms.txt` | AI(ChatGPT·Claude·Perplexity)용 구조화 안내 |
 | `robots.txt` | 검색엔진·AI 크롤러 허용 |
-| `sitemap.xml` | 사이트맵 (3개 페이지, 한/영 hreflang 포함) |
+| `sitemap.xml` | 사이트맵 (9개 페이지, 한/영 hreflang 포함) |
 | `og-cover.png` | SNS 공유 미리보기 이미지 (1200×630) |
 | `README.md` | 이 문서 |
 
