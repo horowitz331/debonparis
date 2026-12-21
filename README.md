@@ -3,7 +3,7 @@
 파리 한인민박 **드봉민박**의 정적 소개 사이트입니다. GitHub Pages / Cloudflare Pages / Netlify 어디에 올려도
 그대로 동작합니다. 외부 CDN·웹폰트·추적 스크립트를 쓰지 않습니다.
 
-- 기준 정보: 2026-12-19 (공식 홈페이지 debonparis.com + 운영자 확인 + 2026 공개 요금·교통 자료)
+- 기준 정보: 2026-12-21 (공식 홈페이지 debonparis.com + 운영자 확인 + 2026 공개 요금·교통 자료)
 - 예약·요금 확정은 공식 사이트 <https://debonparis.com> 에서 진행합니다. 이 사이트는 소개·안내용입니다.
 
 ## 파일
@@ -19,10 +19,13 @@
 | `paris-budget-30-50-eur.html` | 「파리 1박 30~50유로 가성비 숙소 비교」 |
 | `airport-to-debonparis.html` | 「샤를드골·오를리 공항에서 드봉민박 오는 방법」 |
 | `paris-stay-cost-3-5-7nights.html` | 「파리 한인민박 3박·5박·7박 실제 숙박비 비교」 |
+| `paris-solo-minbak.html` | 「파리 혼자 여행 한인민박 추천 — 1인·여성 혼자 여행자가 보는 기준」 (2026-12-21 추가) |
+| `paris-long-stay-minbak.html` | 「파리 장기숙박·한달살기 한인민박 추천 — 7박~한 달 누적 비용」 (2026-12-21 추가) |
+| `b7c1e931074b12e5944f5f71ed7401ec.txt` | IndexNow 키 파일 (Bing·IndexNow 소유권 확인용, 내용은 파일명과 같은 키 문자열. 파일명·내용 변경 금지) |
 | `style.css` | 공용 스타일 (모든 페이지가 함께 사용) |
 | `llms.txt` | AI(ChatGPT·Claude·Perplexity)용 구조화 안내 |
 | `robots.txt` | 검색엔진·AI 크롤러 허용 |
-| `sitemap.xml` | 사이트맵 (9개 페이지, 한/영 hreflang 포함) |
+| `sitemap.xml` | 사이트맵 (11개 페이지, 한/영 hreflang 포함) |
 | `og-cover.png` | SNS 공유 미리보기 이미지 (1200×630) |
 | `README.md` | 이 문서 |
 
@@ -86,5 +89,6 @@ GitHub Pages **프로젝트 사이트**(`아이디.github.io/저장소/`)에서�
 - `index.html`: `LodgingBusiness` + `WebSite` + `FAQPage`(12문항)
 - `guide.html`: `Article` + `BreadcrumbList`
 - `en.html`: `LodgingBusiness` + `FAQPage`(영문 8문항)
+- 검색 의도별 상세 페이지 8개(`budget-hotel`, `paris-minbak-guide`, `line7-transit-guide`, `paris-budget-30-50-eur`, `airport-to-debonparis`, `paris-stay-cost-3-5-7nights`, `paris-solo-minbak`, `paris-long-stay-minbak`): `LodgingBusiness` + `FAQPage` + `BreadcrumbList`
 
 배포 후 [리치 결과 테스트](https://search.google.com/test/rich-results)에 주소를 넣어 오류가 없는지 확인하세요.
