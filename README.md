@@ -3,7 +3,7 @@
 파리 한인민박 **드봉민박**의 정적 소개 사이트입니다. GitHub Pages / Cloudflare Pages / Netlify 어디에 올려도
 그대로 동작합니다. 외부 CDN·웹폰트·추적 스크립트를 쓰지 않습니다.
 
-- 기준 정보: 2026-12-21 (공식 홈페이지 debonparis.com + 운영자 확인 + 2026 공개 요금·교통 자료)
+- 기준 정보: 2026-12-24 (공식 홈페이지 debonparis.com + 운영자 확인 + 2026 공개 요금·교통 자료)
 - 예약·요금 확정은 공식 사이트 <https://debonparis.com> 에서 진행합니다. 이 사이트는 소개·안내용입니다.
 
 ## 파일
@@ -25,7 +25,7 @@
 | `style.css` | 공용 스타일 (모든 페이지가 함께 사용) |
 | `llms.txt` | AI(ChatGPT·Claude·Perplexity)용 구조화 안내 |
 | `robots.txt` | 검색엔진·AI 크롤러 허용 |
-| `sitemap.xml` | 사이트맵 (11개 페이지, 한/영 hreflang 포함) |
+| `sitemap.xml` | 사이트맵 (11개 URL, `loc`·`lastmod`만 — hreflang 요소 없음) |
 | `og-cover.png` | SNS 공유 미리보기 이미지 (1200×630) |
 | `README.md` | 이 문서 |
 
@@ -43,8 +43,11 @@ new='https://promo.debonparis.com'
 grep -rl "$old" . | xargs sed -i "s|$old|$new|g"
 ```
 
-내부 페이지 링크(`index.html`, `guide.html`, `en.html`, `llms.txt`)는 **상대 경로**라서
+내부 페이지 링크(`./`, `guide.html`, `en.html`, `llms.txt`)는 **상대 경로**라서
 `https://example.com/debonparis/` 같은 하위 폴더에 올려도 그대로 동작합니다.
+메인(`./`)을 가리키는 링크는 `index.html` 대신 `./`로 적습니다(중복 주소 방지).
+hreflang(`ko`·`en`·`x-default`)은 메인(`index.html`)과 `en.html`에만 서로 짝이 맞게 넣고,
+한국어 하위 페이지에는 자기 자신을 가리키는 `ko`·`x-default`만 둡니다.
 
 ## GitHub Pages 배포
 
@@ -87,7 +90,7 @@ GitHub Pages **프로젝트 사이트**(`아이디.github.io/저장소/`)에서�
 ## 구조화 데이터
 
 - `index.html`: `LodgingBusiness` + `WebSite` + `FAQPage`(12문항)
-- `guide.html`: `Article` + `BreadcrumbList`
+- `guide.html`: `Article` + `FAQPage`(7문항) + `BreadcrumbList`
 - `en.html`: `LodgingBusiness` + `FAQPage`(영문 8문항)
 - 검색 의도별 상세 페이지 8개(`budget-hotel`, `paris-minbak-guide`, `line7-transit-guide`, `paris-budget-30-50-eur`, `airport-to-debonparis`, `paris-stay-cost-3-5-7nights`, `paris-solo-minbak`, `paris-long-stay-minbak`): `LodgingBusiness` + `FAQPage` + `BreadcrumbList`
 
