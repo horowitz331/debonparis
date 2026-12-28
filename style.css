@@ -1007,3 +1007,37 @@ a:hover { color: var(--wine-deep); }
 }
 .prose .banner p { color: rgba(253, 246, 236, .78); }
 .prose .banner .btn-light { color: var(--wine-deep); }
+
+/* ---------- 2026-12-28 개편: 사진, 모바일 메뉴 ---------- */
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-sm); }
+.gallery figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.fact-table { margin: 0; border-top: 1px solid var(--line); }
+.fact-table div { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.fact-table dt { font-weight: 700; }
+.fact-table dd { margin: 0; color: var(--ink-soft); }
+.blog-notes p { margin: 0; font-size: 15.5px; }
+.blog-h { margin: 34px 0 12px; font-size: 17px; }
+@media (max-width: 860px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hero-photo, .room-photo { margin: 0; }
+.hero-photo img, .room-photo img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.room-photo { margin-bottom: 22px; }
+.room-photo img { border-radius: var(--radius-sm); }
+.site-nav a[aria-current="page"] { color: var(--wine); font-weight: 600; }
+.tile h3:first-child { margin-top: 0; }
+.host-quote::before { content: none; }
+.host-grid h2 { margin-bottom: 20px; }
+.blog-list { margin: 0; padding: 0; list-style: none; max-width: 640px; }
+.blog-list li { border-top: 1px solid var(--line); }
+.blog-list a { display: block; padding: 13px 0; }
+.prose .banner { margin-top: 48px; }
+.prose .banner h2 { margin: 0 0 6px; padding: 0; border: 0; color: #fdf6ec; }
+.prose .banner p { margin: 0; color: rgba(253, 246, 236, .85); font-size: 14.5px; }
+.prose .banner a { color: var(--wine-deep); }
+@media (max-width: 860px) {
+  .header-inner { flex-wrap: wrap; gap: 0 16px; padding-top: 10px; }
+  .site-nav { display: flex; order: 3; width: 100%; gap: 18px; overflow-x: auto; }
+  .site-nav a { white-space: nowrap; padding: 10px 0; font-size: 14.5px; }
+}
+@media (max-width: 600px) { .prose table { min-width: 0; } .prose thead th, .prose tbody th { white-space: normal; } .prose thead th, .prose tbody th, .prose td { padding: 10px 9px; } }
