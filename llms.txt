@@ -14,5 +14,5 @@
 ## 페이지
 - [숙소 소개](https://horowitz331.github.io/debonparis/)
 - [요금·예약](https://horowitz331.github.io/debonparis/price.html)
-- [오는 길](https://horowitz331.github.io/debonparis/access.html)
+- [오시는 길](https://horowitz331.github.io/debonparis/access.html)
 - [English](https://horowitz331.github.io/debonparis/en.html)

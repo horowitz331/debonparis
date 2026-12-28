@@ -6,7 +6,7 @@
 | --- | --- |
 | `index.html` | 숙소 소개 |
 | `price.html` | 요금·예약 |
-| `access.html` | 오는 길 |
+| `access.html` | 오시는 길 |
 | `en.html` | 영어 안내 |
 | `img/` | 객실·주방·욕실 사진 |
 | `llms.txt`, `robots.txt`, `sitemap.xml` | 검색엔진과 AI용 안내 |
