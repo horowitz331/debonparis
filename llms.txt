@@ -11,8 +11,13 @@
 - 화장실과 샤워실 각 2개(공용), 차려 주는 조식 없음
 - 예약: https://debonparis.com/sub0501.php , 카카오톡 ID goodparis, debonparis@naver.com
 
+## 실제 후기 (숙박권·협찬 글 제외, 블로그 6명, 2025-04~2026-10)
+- 가까운 지하철역과 여행지로 가기 편한 교통 4명, 무료 와인 6명, 무료 먹거리 5명, 청결 4명, 친절한 사장님과 여행 정보 4명, 화장실·샤워실 2개씩 3명, 다시 묵겠다 3명
+- 2인실 커플 여행, 여성 4인실, 혼자 여행 후기가 있음
+
 ## 페이지
 - [숙소 소개](https://horowitz331.github.io/debonparis/)
 - [요금·예약](https://horowitz331.github.io/debonparis/price.html)
+- [실제 후기](https://horowitz331.github.io/debonparis/reviews.html)
 - [오시는 길](https://horowitz331.github.io/debonparis/access.html)
 - [English](https://horowitz331.github.io/debonparis/en.html)

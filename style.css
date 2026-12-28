@@ -1041,3 +1041,10 @@ a:hover { color: var(--wine-deep); }
   .site-nav a { white-space: nowrap; padding: 10px 0; font-size: 14.5px; }
 }
 @media (max-width: 600px) { .prose table { min-width: 0; } .prose thead th, .prose tbody th { white-space: normal; } .prose thead th, .prose tbody th, .prose td { padding: 10px 9px; } }
+
+/* ---------- 후기 ---------- */
+.review { padding: 26px 0 22px; border-top: 1px solid var(--line); }
+.prose .review h3 { margin: 0; }
+.prose .review-meta { margin: 2px 0 14px; font-size: 14.5px; color: var(--ink-mute); }
+.prose .review blockquote { margin: 0 0 14px; padding: 0; border: 0; background: none; font-size: 19px; font-weight: 600; line-height: 1.55; color: var(--wine); }
+.prose .review-src { font-size: 15px; }
